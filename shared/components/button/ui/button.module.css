@@ -1,0 +1,16 @@
+.button {
+  display: grid;
+  align-items: center;
+  transition: all var(--transition) !important;
+  user-select: none;
+
+  cursor: pointer !important;
+
+  &.activeScale:active {
+    transform: scale(0.95);
+  }
+
+  &.justifyCenter {
+    justify-content: center;
+  }
+}
