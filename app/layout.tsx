@@ -10,6 +10,7 @@ import "./styles/colors.css";
 import "./styles/text.css";
 import "./styles/utilities.css";
 import "./styles/global.css";
+import ClientRootLayout from "./client-layout";
 
 export const metadata: Metadata = layoutMetadata;
 
@@ -20,7 +21,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ru" className={classNames(...layoutFonts)}>
-      <body>{children}</body>
+      <body className={"flex-column body"}>
+        <ClientRootLayout>{children}</ClientRootLayout>
+      </body>
     </html>
   );
 }
