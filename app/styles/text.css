@@ -1,0 +1,83 @@
+.text-heading,
+.heading,
+.bounded {
+  font-family: var(--font-bounded);
+}
+
+.text-body,
+.body-text,
+.onest {
+  font-family: var(--font-onest);
+}
+
+.prewrap {
+  white-space: pre-wrap;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+/* weights */
+.medium {
+  font-weight: 500;
+}
+
+.bold {
+  font-weight: 700;
+}
+
+/* colors */
+.black {
+  color: var(--black);
+}
+
+.white {
+  color: var(--white);
+}
+
+
+/* sizes */
+.text-48-32 {
+  font-size: clamp(2rem, 1.545rem + 1.82vw, 3rem);
+}
+
+.text-36-24 {
+  font-size: clamp(1.5rem, 1.159rem + 1.36vw, 2.25rem);
+}
+
+.text-28 {
+  font-size: 28px;
+}
+
+.text-20 {
+  font-size: 20px;
+}
+
+.text-20-16 {
+  font-size: clamp(1rem, 0.886rem + 0.45vw, 1.25rem);
+}
+
+.text-20-14 {
+  font-size: clamp(0.875rem, 0.705rem + 0.68vw, 1.25rem);
+}
+
+.text-16 {
+  font-size: 16px;
+}
+
+.text-16-12 {
+  font-size: clamp(0.75rem, 0.636rem + 0.45vw, 1rem);
+}
+
+.text-14-12 {
+  font-size: clamp(0.75rem, 0.693rem + 0.23vw, 0.875rem);
+}
+
+.text-14 {
+  font-size: 14px;
+}
+
+.text-12 {
+  font-size: 12px;
+}
